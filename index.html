@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS 3.1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">NEXUS<span>.</span></div>
+    <div class="top-info">
+      <div id="clock">00:00:00</div>
+      <div id="date"></div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL SPACE</p>
+        <h1>Welcome to <span>NEXUS</span></h1>
+        <p>Your PC. Your world. Your control.</p>
+      </div>
+      <div class="status-pill"><span class="status-dot"></span> SYSTEM ONLINE</div>
+    </section>
+
+    <section class="music-section panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">NEXUS AUDIO</p>
+          <h2>Music Studio</h2>
+        </div>
+        <span class="music-tag">3.1 LITE</span>
+      </div>
+
+      <div class="music-search">
+        <input id="youtubeSearch" type="text" placeholder="Search any song on YouTube...">
+        <button id="youtubeSearchBtn">Search YouTube ↗</button>
+      </div>
+      <p class="hint">Search opens YouTube in a new tab. No API key needed.</p>
+
+      <div class="music-layout">
+        <div class="music-left">
+          <div class="local-heading">
+            <div>
+              <h3>Your Local Music</h3>
+              <p class="muted">Play songs stored on your computer</p>
+            </div>
+            <label class="upload-btn" for="musicFiles">＋ Add Songs</label>
+            <input id="musicFiles" type="file" accept="audio/*" multiple hidden>
+          </div>
+
+          <div id="playlist" class="playlist">
+            <div class="empty-playlist">
+              <div class="empty-icon">♫</div>
+              <p>Your playlist is empty</p>
+              <span>Add music from your PC to get started.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <div class="album-art">
+            <div class="sound-bars"><i></i><i></i><i></i><i></i><i></i></div>
+            <span>♫</span>
+          </div>
+          <p class="eyebrow">NOW PLAYING</p>
+          <h3 id="trackTitle">No song selected</h3>
+          <p id="trackArtist" class="muted">Choose a song from your playlist</p>
+
+          <audio id="audioPlayer"></audio>
+
+          <div class="progress-area">
+            <input id="progress" type="range" min="0" max="100" value="0">
+            <div class="time-row">
+              <span id="currentTime">0:00</span>
+              <span id="duration">0:00</span>
+            </div>
+          </div>
+
+          <div class="player-controls">
+            <button id="previousBtn" class="control-btn" title="Previous">|◀</button>
+            <button id="playBtn" class="play-btn" title="Play">▶</button>
+            <button id="nextBtn" class="control-btn" title="Next">▶|</button>
+          </div>
+
+          <div class="volume-row">
+            <span>🔊</span>
+            <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="widget-grid">
+      <div class="panel widget">
+        <p class="eyebrow">YOUR TASKS</p>
+        <h2>Task Manager</h2>
+        <div class="task-entry">
+          <input id="taskInput" type="text" placeholder="Add a task...">
+          <button id="addTaskBtn">+</button>
+        </div>
+        <ul id="taskList" class="task-list"></ul>
+      </div>
+
+      <div class="panel widget">
+        <p class="eyebrow">STAY FOCUSED</p>
+        <h2>Focus Timer</h2>
+        <div id="timerDisplay" class="timer-display">25:00</div>
+        <p id="timerMode" class="muted">Focus session</p>
+        <div class="timer-buttons">
+          <button id="startTimerBtn">Start</button>
+          <button id="resetTimerBtn" class="secondary-btn">Reset</button>
+        </div>
+      </div>
+
+      <div class="panel widget">
+        <p class="eyebrow">LIVE WEATHER</p>
+        <h2>Weather</h2>
+        <div class="weather-entry">
+          <input id="cityInput" type="text" placeholder="Enter a city...">
+          <button id="weatherBtn">Go</button>
+        </div>
+        <div id="weatherResult" class="weather-result">
+          <span class="weather-icon">☀️</span>
+          <p>Search a city to see its weather.</p>
+        </div>
+      </div>
+
+      <div class="panel widget">
+        <p class="eyebrow">MAKE IT YOURS</p>
+        <h2>Choose Theme</h2>
+        <p class="muted">Change your NEXUS colours.</p>
+        <div class="theme-buttons">
+          <button class="theme-choice purple" data-theme="purple" aria-label="Purple theme"></button>
+          <button class="theme-choice blue" data-theme="blue" aria-label="Blue theme"></button>
+          <button class="theme-choice red" data-theme="red" aria-label="Red theme"></button>
+          <button class="theme-choice green" data-theme="green" aria-label="Green theme"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel gaming-panel">
+      <div>
+        <p class="eyebrow">TAKE A BREAK</p>
+        <h2>Gaming Hub</h2>
+        <p class="muted">Your favourite gaming destinations.</p>
+      </div>
+      <div class="game-links">
+        <a href="https://www.roblox.com/" target="_blank" rel="noopener">Roblox ↗</a>
+        <a href="https://store.steampowered.com/" target="_blank" rel="noopener">Steam ↗</a>
+        <a href="https://www.minecraft.net/" target="_blank" rel="noopener">Minecraft ↗</a>
+      </div>
+    </section>
+
+    <footer>NEXUS 3.1 LITE <span>•</span> BUILT FOR YOUR PC</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
